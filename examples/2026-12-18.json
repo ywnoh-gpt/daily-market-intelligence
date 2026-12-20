@@ -1,0 +1,11 @@
+{
+  "forecast_date":"2026-12-18","issued_at_kst":"2026-12-18T22:04:00+09:00","target_session_et":"2026-12-18","session_confirmed_open":true,
+  "caption":"2026.12.18 DAILY MARKET INTELLIGENCE\nNASDAQ 100 — 하락 40%\nMU — 하락 60%\nNVDA — 하락 50%\nTSM — 하락 45%\nGOOGL — 횡보 40%\nNDX 및 TSM은 원본 기준 채점 제외. 직전 종가 대비 ±1% 판정.\n#미국주식 #나스닥 #DailyMarketIntelligence",
+  "predictions":[
+    {"ticker":"^NDX","reference_close":null,"probability_up":25,"probability_flat":35,"probability_down":40,"prediction":"DOWN","scoring":"EXCLUDED","catalysts":"AI 반도체 차익실현 및 금리 부담","counter":"AI 투자 기대 회복","invalidation":"선물·반도체 동반 강세","source_label":"Yahoo Finance"},
+    {"ticker":"MU","reference_close":859.81,"probability_up":20,"probability_flat":20,"probability_down":60,"prediction":"DOWN","scoring":"ELIGIBLE","catalysts":"실적 기대치 및 수출 규제 부담","counter":"견조한 실적 재평가","invalidation":"직전 종가 회복 및 유지","source_label":"Reuters / Day Trading Prep"},
+    {"ticker":"NVDA","reference_close":137.77,"probability_up":25,"probability_flat":25,"probability_down":50,"prediction":"DOWN","scoring":"ELIGIBLE","catalysts":"11.75% 급등 후 차익실현 위험","counter":"AI 인프라 투자 기대 지속","invalidation":"+2% 이상 및 업종 동반 상승","source_label":"Day Trading Prep"},
+    {"ticker":"TSM","reference_close":357.11,"probability_up":25,"probability_flat":30,"probability_down":45,"prediction":"DOWN","scoring":"EXCLUDED","catalysts":"반도체 업종 수급 약화","counter":"파운드리 수요 차별화","invalidation":"업종 약세 중 +1% 초과","source_label":"StockHub (잠정)"},
+    {"ticker":"GOOGL","reference_close":279.92,"probability_up":30,"probability_flat":40,"probability_down":30,"prediction":"FLAT","scoring":"ELIGIBLE","catalysts":"급등 후 차익실현 및 위험 차별화","counter":"기술주 방향성 확대","invalidation":"독립적인 신규 기업 촉매","source_label":"Day Trading Prep"}
+  ]
+}
